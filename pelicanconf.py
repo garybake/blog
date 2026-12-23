@@ -25,6 +25,7 @@ STATIC_PATHS = ["images"]
 STATIC_PATHS = [
     'images', 
     'extra/robots.txt', 
+    'extra/htaccess',
     'extra/favicon.ico',
     'extra/SKILL.md',
     'extra/COGNITIVE_OWNERSHIP.md',
@@ -34,10 +35,19 @@ STATIC_PATHS = [
 ARTICLE_EXCLUDES = ['extra']
 EXTRA_PATH_METADATA = {
     'extra/robots.txt': {'path': 'robots.txt'},
+    'extra/htaccess': {'path': '.htaccess'},
     'extra/favicon.ico': {'path': 'favicon.ico'}
 }
 
 THEME = 'Flex'
+REL_CANONICAL = True
+
+# Setting PLUGINS turns off auto-loading, so installed plugins must be listed too
+PLUGIN_PATHS = ['plugins']
+PLUGINS = ['sitemap', 'llms']
+
+# Pages to leave out of llms.txt. About is still placeholder text
+LLMS_EXCLUDE_PAGES = ['About']
 
 GITHUB_URL = 'https://github.com/garybake'
 TWITTER_USERNAME = 'MrGaryBake'
