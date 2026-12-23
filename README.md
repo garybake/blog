@@ -27,6 +27,15 @@ Generate for upload to website
 
     make publish
 
+### LLM readable output
+Every build also writes a markdown copy of each article (`/seams1.md`), `/index.md` and `/llms.txt`.
+This is done by `plugins/llms.py`. Nothing extra is needed when adding an article.
+
+### Tests
+
+    pip install -r requirements-dev.txt
+    pytest
+
 
 Blog ideas
 ==========

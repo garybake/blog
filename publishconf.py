@@ -6,8 +6,8 @@ import sys
 sys.path.append(os.curdir)
 from pelicanconf import *
 
-SITEURL = ''
-RELATIVE_URLS = True
+# Canonical, og:url and JSON-LD links need full URLs
+RELATIVE_URLS = False
 ROBOTS = "index, follow"
 
 FEED_ALL_ATOM = 'feeds/all.atom.xml'
@@ -16,6 +16,7 @@ CATEGORY_FEED_ATOM = 'feeds/%s.atom.xml'
 DELETE_OUTPUT_DIRECTORY = True
 
 SITEURL = 'https://garybake.com'
+SITELOGO = SITEURL + SITELOGO
 
 GOOGLE_ANALYTICS = "G-XCS9RSVN8Z"
 
