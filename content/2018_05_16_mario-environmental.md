@@ -159,7 +159,7 @@ Next: Make a clean environment api
 
 ### Links
 
-- [Part 1. GBakeBoy Emulator](./GBakeBoy.html)  
-- [Part 2. Mario Environmental](./mario-environmental.html)  
-- [Part 3. Mario Environment API](./mario-environment-api.html)  
-- [Part 4. Reinforcement Learning - Q-Learning](./mario-learning.html)  
+- [Part 1. GBakeBoy Emulator](/GBakeBoy.html)  
+- [Part 2. Mario Environmental](/mario-environmental.html)  
+- [Part 3. Mario Environment API](/mario-environment-api.html)  
+- [Part 4. Reinforcement Learning - Q-Learning](/mario-learning.html)  
